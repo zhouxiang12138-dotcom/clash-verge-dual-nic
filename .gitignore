@@ -2,3 +2,6 @@ config.yaml
 *.log
 .DS_Store
 Thumbs.db
+.ghuser.json
+.repo.json
+.repo_resp.json
