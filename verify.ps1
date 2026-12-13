@@ -2,11 +2,11 @@
 .SYNOPSIS
     验证 Windows 双网卡 + Clash Verge Rev 分流是否生效
 .EXAMPLE
-    .\verify.ps1 -DirectIface "以太网 2" -ProxyIface "以太网 4"
+    .\verify.ps1 -DirectIface "以太网 2" -ProxyIface "以太网 3"
 #>
 param(
     [string]$DirectIface = "以太网 2",
-    [string]$ProxyIface  = "以太网 4"
+    [string]$ProxyIface  = "以太网 3"
 )
 
 Write-Host "=== 网卡跃点数检查 ===" -ForegroundColor Cyan

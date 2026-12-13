@@ -3,7 +3,7 @@
 
 var SPLIT_NIC_ENABLE = true;   // 总开关：拔掉副网卡时改为 false 即可切回单网卡模式
 var DIRECT_IFACE = "以太网 2"; // 国内 / 直连网卡名称（请与 Get-NetAdapter 输出完全一致）
-var PROXY_IFACE = "以太网 4";  // 代理节点出站网卡名称
+var PROXY_IFACE = "以太网 3";  // 代理节点出站网卡名称
 
 // 直连网卡使用的 DNS（校园网/内网环境可替换为内网 DNS）
 var DIRECT_DNS = ["223.5.5.5", "119.29.29.29"];
