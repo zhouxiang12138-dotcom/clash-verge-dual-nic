@@ -1,0 +1,4 @@
+config.yaml
+*.log
+.DS_Store
+Thumbs.db

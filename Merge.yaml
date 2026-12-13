@@ -1,0 +1,38 @@
+# Clash Verge Rev 全局扩展覆写配置（Merge.yaml 模板）
+# 请根据实际网卡名称修改 "以太网 2" 与 "以太网 4"
+
+profile:
+  store-selected: true
+
+interface-name: "以太网 2"
+
+tun:
+  enable: true
+  stack: system
+  auto-route: true
+  strict-route: false
+  auto-detect-interface: false
+  dns-hijack:
+    - any:53
+
+dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  default-nameserver:
+    - 223.5.5.5#以太网 2
+    - 119.29.29.29#以太网 2
+  proxy-server-nameserver:
+    - 223.5.5.5#以太网 4
+    - 119.29.29.29#以太网 4
+  nameserver:
+    - 223.5.5.5#以太网 2
+    - 119.29.29.29#以太网 2
+  fake-ip-filter:
+    - '*.lan'
+    - '*.local'
+    - '*.localdomain'
+    - '+.msftconnecttest.com'
+    - '+.msftncsi.com'
+    - '+.windowsupdate.com'
